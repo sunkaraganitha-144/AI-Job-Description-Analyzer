@@ -1,0 +1,10 @@
+# Query: data=report
+# ContextLines: 1
+
+1 result - 1 file
+
+app.py:
+  440                  "⬇️ Download Analysis Report",
+  441:                 data=creat_pdf(report),
+  442                  file_name="resume_analysis.pdf",
+  443                      mime="application/pdf",
